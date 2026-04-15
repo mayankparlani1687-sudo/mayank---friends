@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mayank's Friends</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+    <h2>Are you friends of Mayank Parlani?</h2>
+
+    <button onclick="checkAnswer('yes')">Yes</button>
+    <button onclick="checkAnswer('no')">No</button>
+
+    <div id="nameSection" style="display:none; margin-top:20px;">
+        <h3>Enter your name:</h3>
+        <input type="text" id="username">
+        <button onclick="showMessage()">Submit</button>
+    </div>
+
+    <h3 id="message" style="margin-top:20px;"></h3>
+
+    <script>
+        function checkAnswer(answer) {
+            if (answer === 'yes') {
+                document.getElementById("nameSection").style.display = "block";
+            } else {
+                document.getElementById("message").innerText = "Then this is not for you.";
+            }
+        }
+
+        function showMessage() {
+            let name = document.getElementById("username").value.toLowerCase();
+            let msg = "";
+
+            if (name === "palak patel") {
+    msg = "Are billu badmosh 😼 (cr ji) aap! Sorry 🙏";
+} else if (name === "saksham sharma") {
+    msg = "Saksham, my brother from another mother 🫂 (aao chopati pe) 👽";
+} else if (name === "pragati bansal") {
+    msg = "Bauni bansal 🤏 aap (momos khila de) please 🥺";
+} else {
+    msg = "Sorry, nothing for you.";
+}
+
+            document.getElementById("message").innerText = msg;
+        }
+    </script>
+
+</body>
+</html>
